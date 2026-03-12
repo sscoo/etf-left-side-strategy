@@ -188,7 +188,7 @@ def left_side_strategy(df, threshold=0.10):
 
 if __name__ == "__main__":
     # 以 880482 为例
-    target_symbol = "880482"
+    target_symbol = "399901"
     target_threshold = 0.10  # 10%
     
     print(f"============== A股左侧板块指数策略统计 ({target_symbol}) ==============\n")

@@ -58,7 +58,7 @@ def calculate_statistics(csv_file):
         print(f"跌幅 >= 50%    的次数: {count_below_50:3} 占总下跌的概率: {prob_below_50*100:6.2f}%")
 
 if __name__ == "__main__":
-    target_csv = "left_side_strategy_880482.csv"
+    target_csv = "left_side_strategy_399901.csv"
     try:
         calculate_statistics(target_csv)
     except FileNotFoundError:
